@@ -1,6 +1,6 @@
 # LP data pipeline run report
 
-Run time: 2026-12-02 11:49 UTC
+Run time: 2026-12-03 15:53 UTC
 
 Data quality issues: **4**  
 Reconciliation breaks (admin vs ledger): **3**
